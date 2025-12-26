@@ -1,0 +1,31 @@
+# Logs (sensitive data)
+logs/*
+!logs/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Encryption key (sensitive)
+src/security/secret.key
+
+# OS files
+.DS_Store
+Thumbs.db
+# IDE files
+.vscode/        
+.idea/
+*.iml   
+# Environment files
+.env
+.venv/      
+env/
+venv/
+ENV/
+# Distribution / packaging
+build/  
+dist/
+*.egg-info/ 
+
